@@ -3,6 +3,4 @@ This mod adjusts engine thrust and part masses to more realistic values and scal
 
 **Compatibility Note:** If you have RSS_Adapter installed, it is strongly recommended that you delete the Base Patch folder from the RSS_Adapter installation directory and remove `Tantares_Engines_Patch`, `Tantares_v16.2` to avoid configuration conflicts.
 
-**Ready:
-Zenit-2
-Proton K/M**
+**Ready: Zenit-2, Proton K/M**
